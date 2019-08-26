@@ -1,0 +1,14 @@
+* Assuming that you already have [g++](https://gcc.gnu.org/) and [bash](http://tiswww.case.edu/php/chet/bash/bashtop.html) installed, run the following commands to setup the [kenlm](https://github.com/kpu/kenlm) library properly:
+    * `wget -O - https://kheafield.com/code/kenlm.tar.gz |tar xz`
+    * `mkdir kenlm/build`
+    * `cd kenlm/build`
+    * `sudo apt-get install build-essential libboost-all-dev cmake zlib1g-dev libbz2-dev liblzma-dev` (to install basic dependencies)
+    * Install [Boost](https://www.boost.org/):
+        * Download boost_1_67_0.tar.bz2 from [here](https://www.boost.org/users/history/version_1_67_0.html)
+        * `tar --bzip2 -xf /path/to/boost_1_67_0.tar.bz2`
+    * Install [Eigen](http://eigen.tuxfamily.org/index.php?title=Main_Page):
+        * `export EIGEN3_ROOT=$HOME/eigen-eigen-07105f7124f9`
+        * `cd $HOME; wget -O - https://bitbucket.org/eigen/eigen/get/3.2.8.tar.bz2 |tar xj`
+        * Go back to the `kenlm/build` folder and run `rm CMakeCache.txt`
+    * `cmake ..`
+    * `make -j2`
