@@ -1,3 +1,8 @@
+方法1：pip安装， pip install https://github.com/kpu/kenlm/archive/master.zip
+
+方法2：[linux下编译安装教程](https://blog.csdn.net/mingzai624/article/details/79560063)。
+
+方法3：同上：
 * Assuming that you already have [g++](https://gcc.gnu.org/) and [bash](http://tiswww.case.edu/php/chet/bash/bashtop.html) installed, run the following commands to setup the [kenlm](https://github.com/kpu/kenlm) library properly:
     * `wget -O - https://kheafield.com/code/kenlm.tar.gz |tar xz`
     * `mkdir kenlm/build`
