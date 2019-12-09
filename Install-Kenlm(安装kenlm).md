@@ -19,4 +19,4 @@
     * `make -j2`
 
 
-https://github.com/shibing624/pycorrector/issues/71#issuecomment-563040699
+相关windows安装kenlm的issue：https://github.com/shibing624/pycorrector/issues/71#issuecomment-563040699
