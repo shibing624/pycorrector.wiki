@@ -17,3 +17,6 @@
         * Go back to the `kenlm/build` folder and run `rm CMakeCache.txt`
     * `cmake ..`
     * `make -j2`
+
+
+https://github.com/shibing624/pycorrector/issues/71#issuecomment-563040699
