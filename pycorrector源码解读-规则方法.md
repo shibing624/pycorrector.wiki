@@ -1,0 +1,1 @@
+知乎上看到一位网友对pycorrector的源码解读，比较有参考意义。附上：https://zhuanlan.zhihu.com/p/138981644  
