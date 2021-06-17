@@ -8,6 +8,12 @@
     * `mkdir kenlm/build`
     * `cd kenlm/build`
     * `sudo apt-get install build-essential libboost-all-dev cmake zlib1g-dev libbz2-dev liblzma-dev` (to install basic dependencies)
+    * `cmake ..`
+    * `make -j2`
+    * `cd ..` # 返回上一层
+    * `python3 setup.py install` # 安装kenlm到python库中
+
+其中`cmake ..`时可能提示某些工具缺失，安装相应工具即可：
     * Install [Boost](https://www.boost.org/):
         * `cd $HOME`, Download boost_1_67_0.tar.bz2 from [here](https://www.boost.org/users/history/version_1_67_0.html)
         * 解压：`tar --bzip2 -xf $HOME/boost_1_67_0.tar.bz2`
@@ -16,9 +22,7 @@
     * Install [Eigen3](http://eigen.tuxfamily.org/index.php?title=Main_Page):
         * `cd $HOME; wget -O - https://gitlab.com/libeigen/eigen/-/archive/3.2.10/eigen-3.2.10.tar.bz2 |tar xj`
         * `export Eigen3_DIR=$HOME/eigen-3.2.10`
-        * Go back to the `kenlm/build` folder and run `rm CMakeCache.txt`
-    * `cmake ..`
-    * `make -j2`
+        * Go back to the `kenlm/build` folder and run `rm CMakeCache.txt` 
 
 
 相关windows安装kenlm的issue：https://github.com/shibing624/pycorrector/issues/71#issuecomment-563040699
