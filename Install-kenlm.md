@@ -1,7 +1,7 @@
 方法1：pip安装， pip install https://github.com/kpu/kenlm/archive/master.zip
 
 方法2：
-do it:
+方法1不奏效，就是依赖的工具没装，centos安装如下:
 ```
 sudo yum install boost boost-devel
 sudo yum install zlib zlib-devel
