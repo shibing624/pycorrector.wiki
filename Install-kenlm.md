@@ -1,3 +1,7 @@
+### kenlm版本更新到0.1版本啦，`pip install kenlm` 直接安装就可以成功。
+
+
+
 方法1：pip安装， pip install https://github.com/kpu/kenlm/archive/master.zip
 
 方法2：
