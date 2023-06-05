@@ -14,4 +14,3 @@
 
 - [更新记录](https://github.com/shibing624/pycorrector/wiki/TODO)
 - [优化建议](https://github.com/shibing624/pycorrector/wiki/%E7%BA%A0%E9%94%99%E4%BC%98%E5%8C%96%E5%BB%BA%E8%AE%AE)
-- [](https://github.com/shibing624/pycorrector/wiki/%E7%BB%9F%E8%AE%A1%E8%AF%AD%E8%A8%80%E6%A8%A1%E5%9E%8B%E5%8E%9F%E7%90%86)
